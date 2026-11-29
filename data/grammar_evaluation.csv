@@ -1,0 +1,103 @@
+sentence_id,original_sentence,expected_corrected,is_correct,error_category,error_span
+1,"She go to college every day.","She goes to college every day.",False,Subject-Verb Agreement,go
+2,"They is playing cricket in the garden.","They are playing cricket in the garden.",False,Subject-Verb Agreement,is
+3,"He have two cars parked outside.","He has two cars parked outside.",False,Subject-Verb Agreement,have
+4,"I has completed my homework.","I have completed my homework.",False,Subject-Verb Agreement,has
+5,"He don't like spicy food.","He doesn't like spicy food.",False,Subject-Verb Agreement,don't
+6,"She don't understand the assignment.","She doesn't understand the assignment.",False,Subject-Verb Agreement,don't
+7,"They has finished their examination.","They have finished their examination.",False,Subject-Verb Agreement,has
+8,"We has submitted the project report.","We have submitted the project report.",False,Subject-Verb Agreement,has
+9,"They was waiting at the bus station.","They were waiting at the bus station.",False,Subject-Verb Agreement,was
+10,"We was excited about the workshop.","We were excited about the workshop.",False,Subject-Verb Agreement,was
+11,"She were present at the meeting.","She was present at the meeting.",False,Subject-Verb Agreement,were
+12,"He were absent yesterday.","He was absent yesterday.",False,Subject-Verb Agreement,were
+13,"She do not agree with the proposal.","She does not agree with the proposal.",False,Subject-Verb Agreement,do
+14,"He do his work diligently.","He does his work diligently.",False,Subject-Verb Agreement,do
+15,"The cat have caught a small mouse.","The cat has caught a small mouse.",False,Subject-Verb Agreement,have
+16,"She has went to the market.","She has gone to the market.",False,Incorrect Verb Form,went
+17,"He have went to London for studies.","He has gone to London for studies.",False,Incorrect Verb Form,went
+18,"They had went home before sunset.","They had gone home before sunset.",False,Incorrect Verb Form,went
+19,"He did wrote a long letter.","He did write a long letter.",False,Incorrect Verb Form,wrote
+20,"She did played tennis yesterday.","She did play tennis yesterday.",False,Incorrect Verb Form,played
+21,"I did saw him in the library.","I did see him in the library.",False,Incorrect Verb Form,saw
+22,"She has saw that movie already.","She has seen that movie already.",False,Incorrect Verb Form,saw
+23,"He has wrote three scientific papers.","He has written three scientific papers.",False,Incorrect Verb Form,wrote
+24,"I bought a apple from the grocery.","I bought an apple from the grocery.",False,Article Usage,a apple
+25,"She is a engineer at a tech firm.","She is an engineer at a tech firm.",False,Article Usage,a engineer
+26,"He gave me a honest opinion.","He gave me an honest opinion.",False,Article Usage,a honest
+27,"It was a unusual experience.","It was an unusual experience.",False,Article Usage,a unusual
+28,"She found an university in Europe.","She found a university in Europe.",False,Article Usage,an university
+29,"He is an European citizen.","He is a European citizen.",False,Article Usage,an European
+30,"I read an book yesterday.","I read a book yesterday.",False,Article Usage,an book
+31,"She bought an computer online.","She bought a computer online.",False,Article Usage,an computer
+32,"Their is many reasons to study NLP.","There is many reasons to study NLP.",False,Confused Words,Their
+33,"Their are several options available.","There are several options available.",False,Confused Words,Their
+34,"Your welcome to join our study group.","You're welcome to join our study group.",False,Confused Words,Your
+35,"Your right about the algorithm choice.","You're right about the algorithm choice.",False,Confused Words,Your
+36,"Its a wonderful day for learning.","It's a wonderful day for learning.",False,Confused Words,Its
+37,"Its going to rain this afternoon.","It's going to rain this afternoon.",False,Confused Words,Its
+38,"Our grades depend of continuous effort.","Our grades depend on continuous effort.",False,Preposition Usage,depend of
+39,"He is very interested for machine learning.","He is very interested in machine learning.",False,Preposition Usage,interested for
+40,"We congratulate him for his victory.","We congratulate him on his victory.",False,Preposition Usage,congratulate for
+41,"I will recieve the certificate soon.","I will receive the certificate soon.",False,Spelling,recieve
+42,"The students meet tommorow at nine.","The students meet tomorrow at nine.",False,Spelling,tommorow
+43,"Keep these files in a seperate folder.","Keep these files in a separate folder.",False,Spelling,seperate
+44,"We will wait untill the teacher arrives.","We will wait until the teacher arrives.",False,Spelling,untill
+45,"Good grammer is essential for essays.","Good grammar is essential for essays.",False,Spelling,grammer
+46,"This algorithm is definately faster.","This algorithm is definitely faster.",False,Spelling,definately
+47,"She she is a diligent student.","She is a diligent student.",False,Punctuation & Syntax,She she
+48,"The the model achieved good results.","The model achieved good results.",False,Punctuation & Syntax,The the
+49,"He went to to the library.","He went to the library.",False,Punctuation & Syntax,to to
+50,"We love love computer science.","We love computer science.",False,Punctuation & Syntax,love love
+51,"The intelligent student completed the assignment quickly.","The intelligent student completed the assignment quickly.",True,None,None
+52,"I have completed my assignment on time.","I have completed my assignment on time.",True,None,None
+53,"She goes to college every day by train.","She goes to college every day by train.",True,None,None
+54,"They are playing cricket in the spacious stadium.","They are playing cricket in the spacious stadium.",True,None,None
+55,"Natural language processing empowers modern educational software.","Natural language processing empowers modern educational software.",True,None,None
+56,"The teacher explained the complex concept with clarity.","The teacher explained the complex concept with clarity.",True,None,None
+57,"Python is widely used in artificial intelligence and data science.","Python is widely used in artificial intelligence and data science.",True,None,None
+58,"Machine learning algorithms require substantial training data.","Machine learning algorithms require substantial training data.",True,None,None
+59,"We observed high precision and recall during model evaluation.","We observed high precision and recall during model evaluation.",True,None,None
+60,"The library contains thousands of digital research papers.","The library contains thousands of digital research papers.",True,None,None
+61,"He has lived in Bangalore for five consecutive years.","He has lived in Bangalore for five consecutive years.",True,None,None
+62,"She speaks three languages fluently and accurately.","She speaks three languages fluently and accurately.",True,None,None
+63,"The experiment demonstrated consistent and reproducible results.","The experiment demonstrated consistent and reproducible results.",True,None,None
+64,"Computers process natural language through statistical patterns.","Computers process natural language through statistical patterns.",True,None,None
+65,"The university organized an international symposium on robotics.","The university organized an international symposium on robotics.",True,None,None
+66,"Students should review their code before final submission.","Students should review their code before final submission.",True,None,None
+67,"Clean documentation simplifies future software maintenance.","Clean documentation simplifies future software maintenance.",True,None,None
+68,"The weather was pleasant throughout the entire weekend.","The weather was pleasant throughout the entire weekend.",True,None,None
+69,"An apple a day keeps the doctor away.","An apple a day keeps the doctor away.",True,None,None
+70,"There are twelve months in one calendar year.","There are twelve months in one calendar year.",True,None,None
+71,"She wrote an informative article on climate change.","She wrote an informative article on climate change.",True,None,None
+72,"They have solved all the numerical problems correctly.","They have solved all the numerical problems correctly.",True,None,None
+73,"The database administrator configured the backup schedule properly.","The database administrator configured the backup schedule properly.",True,None,None
+74,"We will meet at the conference room at ten o'clock.","We will meet at the conference room at ten o'clock.",True,None,None
+75,"Regular exercise improves mental agility and focus.","Regular exercise improves mental agility and focus.",True,None,None
+76,"The researchers published their findings in a prestigious journal.","The researchers published their findings in a prestigious journal.",True,None,None
+77,"Mathematics provides the theoretical foundation for machine learning.","Mathematics provides the theoretical foundation for machine learning.",True,None,None
+78,"The solar panels generate clean electrical energy efficiently.","The solar panels generate clean electrical energy efficiently.",True,None,None
+79,"Every student received a personalized certificate of completion.","Every student received a personalized certificate of completion.",True,None,None
+80,"He has demonstrated remarkable progress in software engineering.","He has demonstrated remarkable progress in software engineering.",True,None,None
+81,"A thorough literature survey helps identify research gaps.","A thorough literature survey helps identify research gaps.",True,None,None
+82,"The user interface is intuitive and easy to navigate.","The user interface is intuitive and easy to navigate.",True,None,None
+83,"She graduated with top honors from the engineering department.","She graduated with top honors from the engineering department.",True,None,None
+84,"Data visualization helps communicate complex insights clearly.","Data visualization helps communicate complex insights clearly.",True,None,None
+85,"He enjoys reading historical novels and technical manuals.","He enjoys reading historical novels and technical manuals.",True,None,None
+86,"The development team adopted agile project management practices.","The development team adopted agile project management practices.",True,None,None
+87,"Speech recognition systems rely heavily on acoustic models.","Speech recognition systems rely heavily on acoustic models.",True,None,None
+88,"They celebrated the successful deployment of the web application.","They celebrated the successful deployment of the web application.",True,None,None
+89,"A balanced diet contributes to overall well-being.","A balanced diet contributes to overall well-being.",True,None,None
+90,"The algorithm converged to the optimal solution in fewer iterations.","The algorithm converged to the optimal solution in fewer iterations.",True,None,None
+91,"He is pursuing a master's degree in computational linguistics.","He is pursuing a master's degree in computational linguistics.",True,None,None
+92,"Critical thinking is a crucial skill for modern engineers.","Critical thinking is a crucial skill for modern engineers.",True,None,None
+93,"The network latency remained minimal during the stress test.","The network latency remained minimal during the stress test.",True,None,None
+94,"She designed an innovative architecture for real-time analytics.","She designed an innovative architecture for real-time analytics.",True,None,None
+95,"Open-source collaboration drives rapid technological progress.","Open-source collaboration drives rapid technological progress.",True,None,None
+96,"The campus provides excellent facilities for student innovation.","The campus provides excellent facilities for student innovation.",True,None,None
+97,"Automated testing reduces human error during production releases.","Automated testing reduces human error during production releases.",True,None,None
+98,"They visited the national museum of science and industry.","They visited the national museum of science and industry.",True,None,None
+99,"The neural network learned subtle syntactic dependencies accurately.","The neural network learned subtle syntactic dependencies accurately.",True,None,None
+100,"Knowledge representation plays a fundamental role in semantic reasoning.","Knowledge representation plays a fundamental role in semantic reasoning.",True,None,None
+101,"Effective communication strengthens cross-functional engineering teams.","Effective communication strengthens cross-functional engineering teams.",True,None,None
+102,"He solved the differential equation using Laplace transforms.","He solved the differential equation using Laplace transforms.",True,None,None

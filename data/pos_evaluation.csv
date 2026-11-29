@@ -1,0 +1,221 @@
+sentence_id,sentence,token,gold_pos
+1,"The intelligent student completed the assignment quickly.","The",DET
+1,"The intelligent student completed the assignment quickly.","intelligent",ADJ
+1,"The intelligent student completed the assignment quickly.","student",NOUN
+1,"The intelligent student completed the assignment quickly.","completed",VERB
+1,"The intelligent student completed the assignment quickly.","the",DET
+1,"The intelligent student completed the assignment quickly.","assignment",NOUN
+1,"The intelligent student completed the assignment quickly.","quickly",ADV
+1,"The intelligent student completed the assignment quickly.",".",PUNCT
+2,"She goes to college every day.","She",PRON
+2,"She goes to college every day.","goes",VERB
+2,"She goes to college every day.","to",ADP
+2,"She goes to college every day.","college",NOUN
+2,"She goes to college every day.","every",DET
+2,"She goes to college every day.","day",NOUN
+2,"She goes to college every day.",".",PUNCT
+3,"They are playing cricket in the garden.","They",PRON
+3,"They are playing cricket in the garden.","are",AUX
+3,"They are playing cricket in the garden.","playing",VERB
+3,"They are playing cricket in the garden.","cricket",NOUN
+3,"They are playing cricket in the garden.","in",ADP
+3,"They are playing cricket in the garden.","the",DET
+3,"They are playing cricket in the garden.","garden",NOUN
+3,"They are playing cricket in the garden.",".",PUNCT
+4,"I have completed my homework on time.","I",PRON
+4,"I have completed my homework on time.","have",AUX
+4,"I have completed my homework on time.","completed",VERB
+4,"I have completed my homework on time.","my",PRON
+4,"I have completed my homework on time.","homework",NOUN
+4,"I have completed my homework on time.","on",ADP
+4,"I have completed my homework on time.","time",NOUN
+4,"I have completed my homework on time.",".",PUNCT
+5,"London is a very beautiful historical city.","London",PROPN
+5,"London is a very beautiful historical city.","is",AUX
+5,"London is a very beautiful historical city.","a",DET
+5,"London is a very beautiful historical city.","very",ADV
+5,"London is a very beautiful historical city.","beautiful",ADJ
+5,"London is a very beautiful historical city.","historical",ADJ
+5,"London is a very beautiful historical city.","city",NOUN
+5,"London is a very beautiful historical city.",".",PUNCT
+6,"Python is an excellent programming language.","Python",PROPN
+6,"Python is an excellent programming language.","is",AUX
+6,"Python is an excellent programming language.","an",DET
+6,"Python is an excellent programming language.","excellent",ADJ
+6,"Python is an excellent programming language.","programming",NOUN
+6,"Python is an excellent programming language.","language",NOUN
+6,"Python is an excellent programming language.",".",PUNCT
+7,"He reads books and writes stories daily.","He",PRON
+7,"He reads books and writes stories daily.","reads",VERB
+7,"He reads books and writes stories daily.","books",NOUN
+7,"He reads books and writes stories daily.","and",CCONJ
+7,"He reads books and writes stories daily.","writes",VERB
+7,"He reads books and writes stories daily.","stories",NOUN
+7,"He reads books and writes stories daily.","daily",ADV
+7,"He reads books and writes stories daily.",".",PUNCT
+8,"She did not finish the long project.","She",PRON
+8,"She did not finish the long project.","did",AUX
+8,"She did not finish the long project.","not",PART
+8,"She did not finish the long project.","finish",VERB
+8,"She did not finish the long project.","the",DET
+8,"She did not finish the long project.","long",ADJ
+8,"She did not finish the long project.","project",NOUN
+8,"She did not finish the long project.",".",PUNCT
+9,"Three dogs barked loudly outside our house.","Three",NUM
+9,"Three dogs barked loudly outside our house.","dogs",NOUN
+9,"Three dogs barked loudly outside our house.","barked",VERB
+9,"Three dogs barked loudly outside our house.","loudly",ADV
+9,"Three dogs barked loudly outside our house.","outside",ADP
+9,"Three dogs barked loudly outside our house.","our",PRON
+9,"Three dogs barked loudly outside our house.","house",NOUN
+9,"Three dogs barked loudly outside our house.",".",PUNCT
+10,"Because it rained heavily, we stayed inside.","Because",SCONJ
+10,"Because it rained heavily, we stayed inside.","it",PRON
+10,"Because it rained heavily, we stayed inside.","rained",VERB
+10,"Because it rained heavily, we stayed inside.","heavily",ADV
+10,"Because it rained heavily, we stayed inside.",",",PUNCT
+10,"Because it rained heavily, we stayed inside.","we",PRON
+10,"Because it rained heavily, we stayed inside.","stayed",VERB
+10,"Because it rained heavily, we stayed inside.","inside",ADV
+10,"Because it rained heavily, we stayed inside.",".",PUNCT
+11,"The young researcher analyzed the experimental data carefully.","The",DET
+11,"The young researcher analyzed the experimental data carefully.","young",ADJ
+11,"The young researcher analyzed the experimental data carefully.","researcher",NOUN
+11,"The young researcher analyzed the experimental data carefully.","analyzed",VERB
+11,"The young researcher analyzed the experimental data carefully.","the",DET
+11,"The young researcher analyzed the experimental data carefully.","experimental",ADJ
+11,"The young researcher analyzed the experimental data carefully.","data",NOUN
+11,"The young researcher analyzed the experimental data carefully.","carefully",ADV
+11,"The young researcher analyzed the experimental data carefully.",".",PUNCT
+12,"We will travel to Paris next summer.","We",PRON
+12,"We will travel to Paris next summer.","will",AUX
+12,"We will travel to Paris next summer.","travel",VERB
+12,"We will travel to Paris next summer.","to",ADP
+12,"We will travel to Paris next summer.","Paris",PROPN
+12,"We will travel to Paris next summer.","next",ADJ
+12,"We will travel to Paris next summer.","summer",NOUN
+12,"We will travel to Paris next summer.",".",PUNCT
+13,"The blue car stopped suddenly near the red traffic signal.","The",DET
+13,"The blue car stopped suddenly near the red traffic signal.","blue",ADJ
+13,"The blue car stopped suddenly near the red traffic signal.","car",NOUN
+13,"The blue car stopped suddenly near the red traffic signal.","stopped",VERB
+13,"The blue car stopped suddenly near the red traffic signal.","suddenly",ADV
+13,"The blue car stopped suddenly near the red traffic signal.","near",ADP
+13,"The blue car stopped suddenly near the red traffic signal.","the",DET
+13,"The blue car stopped suddenly near the red traffic signal.","red",ADJ
+13,"The blue car stopped suddenly near the red traffic signal.","traffic",NOUN
+13,"The blue car stopped suddenly near the red traffic signal.","signal",NOUN
+13,"The blue car stopped suddenly near the red traffic signal.",".",PUNCT
+14,"Natural language processing empowers modern educational technology.","Natural",ADJ
+14,"Natural language processing empowers modern educational technology.","language",NOUN
+14,"Natural language processing empowers modern educational technology.","processing",NOUN
+14,"Natural language processing empowers modern educational technology.","empowers",VERB
+14,"Natural language processing empowers modern educational technology.","modern",ADJ
+14,"Natural language processing empowers modern educational technology.","educational",ADJ
+14,"Natural language processing empowers modern educational technology.","technology",NOUN
+14,"Natural language processing empowers modern educational technology.",".",PUNCT
+15,"John solved five complex mathematical problems yesterday.","John",PROPN
+15,"John solved five complex mathematical problems yesterday.","solved",VERB
+15,"John solved five complex mathematical problems yesterday.","five",NUM
+15,"John solved five complex mathematical problems yesterday.","complex",ADJ
+15,"John solved five complex mathematical problems yesterday.","mathematical",ADJ
+15,"John solved five complex mathematical problems yesterday.","problems",NOUN
+15,"John solved five complex mathematical problems yesterday.","yesterday",NOUN
+15,"John solved five complex mathematical problems yesterday.",".",PUNCT
+16,"He speaks English fluently and writes clearly.","He",PRON
+16,"He speaks English fluently and writes clearly.","speaks",VERB
+16,"He speaks English fluently and writes clearly.","English",PROPN
+16,"He speaks English fluently and writes clearly.","fluently",ADV
+16,"He speaks English fluently and writes clearly.","and",CCONJ
+16,"He speaks English fluently and writes clearly.","writes",VERB
+16,"He speaks English fluently and writes clearly.","clearly",ADV
+16,"He speaks English fluently and writes clearly.",".",PUNCT
+17,"The library provides quiet study spaces for all students.","The",DET
+17,"The library provides quiet study spaces for all students.","library",NOUN
+17,"The library provides quiet study spaces for all students.","provides",VERB
+17,"The library provides quiet study spaces for all students.","quiet",ADJ
+17,"The library provides quiet study spaces for all students.","study",NOUN
+17,"The library provides quiet study spaces for all students.","spaces",NOUN
+17,"The library provides quiet study spaces for all students.","for",ADP
+17,"The library provides quiet study spaces for all students.","all",DET
+17,"The library provides quiet study spaces for all students.","students",NOUN
+17,"The library provides quiet study spaces for all students.",".",PUNCT
+18,"A small bird sang sweetly on the tall tree.","A",DET
+18,"A small bird sang sweetly on the tall tree.","small",ADJ
+18,"A small bird sang sweetly on the tall tree.","bird",NOUN
+18,"A small bird sang sweetly on the tall tree.","sang",VERB
+18,"A small bird sang sweetly on the tall tree.","sweetly",ADV
+18,"A small bird sang sweetly on the tall tree.","on",ADP
+18,"A small bird sang sweetly on the tall tree.","the",DET
+18,"A small bird sang sweetly on the tall tree.","tall",ADJ
+18,"A small bird sang sweetly on the tall tree.","tree",NOUN
+18,"A small bird sang sweetly on the tall tree.",".",PUNCT
+19,"Although she was tired, she attended the evening lecture.","Although",SCONJ
+19,"Although she was tired, she attended the evening lecture.","she",PRON
+19,"Although she was tired, she attended the evening lecture.","was",AUX
+19,"Although she was tired, she attended the evening lecture.","tired",ADJ
+19,"Although she was tired, she attended the evening lecture.",",",PUNCT
+19,"Although she was tired, she attended the evening lecture.","she",PRON
+19,"Although she was tired, she attended the evening lecture.","attended",VERB
+19,"Although she was tired, she attended the evening lecture.","the",DET
+19,"Although she was tired, she attended the evening lecture.","evening",NOUN
+19,"Although she was tired, she attended the evening lecture.","lecture",NOUN
+19,"Although she was tired, she attended the evening lecture.",".",PUNCT
+20,"The enthusiastic professor welcomed the new batch of engineers.","The",DET
+20,"The enthusiastic professor welcomed the new batch of engineers.","enthusiastic",ADJ
+20,"The enthusiastic professor welcomed the new batch of engineers.","professor",NOUN
+20,"The enthusiastic professor welcomed the new batch of engineers.","welcomed",VERB
+20,"The enthusiastic professor welcomed the new batch of engineers.","the",DET
+20,"The enthusiastic professor welcomed the new batch of engineers.","new",ADJ
+20,"The enthusiastic professor welcomed the new batch of engineers.","batch",NOUN
+20,"The enthusiastic professor welcomed the new batch of engineers.","of",ADP
+20,"The enthusiastic professor welcomed the new batch of engineers.","engineers",NOUN
+20,"The enthusiastic professor welcomed the new batch of engineers.",".",PUNCT
+21,"This novel is very interesting and quite informative.","This",DET
+21,"This novel is very interesting and quite informative.","novel",NOUN
+21,"This novel is very interesting and quite informative.","is",AUX
+21,"This novel is very interesting and quite informative.","very",ADV
+21,"This novel is very interesting and quite informative.","interesting",ADJ
+21,"This novel is very interesting and quite informative.","and",CCONJ
+21,"This novel is very interesting and quite informative.","quite",ADV
+21,"This novel is very interesting and quite informative.","informative",ADJ
+21,"This novel is very interesting and quite informative.",".",PUNCT
+22,"Ten bright students received academic scholarships today.","Ten",NUM
+22,"Ten bright students received academic scholarships today.","bright",ADJ
+22,"Ten bright students received academic scholarships today.","students",NOUN
+22,"Ten bright students received academic scholarships today.","received",VERB
+22,"Ten bright students received academic scholarships today.","academic",ADJ
+22,"Ten bright students received academic scholarships today.","scholarships",NOUN
+22,"Ten bright students received academic scholarships today.","today",NOUN
+22,"Ten bright students received academic scholarships today.",".",PUNCT
+23,"Mary and David have developed an innovative mobile application.","Mary",PROPN
+23,"Mary and David have developed an innovative mobile application.","and",CCONJ
+23,"Mary and David have developed an innovative mobile application.","David",PROPN
+23,"Mary and David have developed an innovative mobile application.","have",AUX
+23,"Mary and David have developed an innovative mobile application.","developed",VERB
+23,"Mary and David have developed an innovative mobile application.","an",DET
+23,"Mary and David have developed an innovative mobile application.","innovative",ADJ
+23,"Mary and David have developed an innovative mobile application.","mobile",ADJ
+23,"Mary and David have developed an innovative mobile application.","application",NOUN
+23,"Mary and David have developed an innovative mobile application.",".",PUNCT
+24,"If the test passes successfully, we will deploy the code.","If",SCONJ
+24,"If the test passes successfully, we will deploy the code.","the",DET
+24,"If the test passes successfully, we will deploy the code.","test",NOUN
+24,"If the test passes successfully, we will deploy the code.","passes",VERB
+24,"If the test passes successfully, we will deploy the code.","successfully",ADV
+24,"If the test passes successfully, we will deploy the code.",",",PUNCT
+24,"If the test passes successfully, we will deploy the code.","we",PRON
+24,"If the test passes successfully, we will deploy the code.","will",AUX
+24,"If the test passes successfully, we will deploy the code.","deploy",VERB
+24,"If the test passes successfully, we will deploy the code.","the",DET
+24,"If the test passes successfully, we will deploy the code.","code",NOUN
+24,"If the test passes successfully, we will deploy the code.",".",PUNCT
+25,"The computer processed the query in two seconds.","The",DET
+25,"The computer processed the query in two seconds.","computer",NOUN
+25,"The computer processed the query in two seconds.","processed",VERB
+25,"The computer processed the query in two seconds.","the",DET
+25,"The computer processed the query in two seconds.","query",NOUN
+25,"The computer processed the query in two seconds.","in",ADP
+25,"The computer processed the query in two seconds.","two",NUM
+25,"The computer processed the query in two seconds.","seconds",NOUN
+25,"The computer processed the query in two seconds.",".",PUNCT

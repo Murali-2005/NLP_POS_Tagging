@@ -1,0 +1,11 @@
+sentence_id,category,sentence,description
+1,Subject-Verb Agreement,"She go to college every day. They is playing cricket.","Demonstrates singular and plural subject-verb mismatches."
+2,Subject-Verb Agreement,"He have two brothers and I has one sister.","Demonstrates irregular have/has agreement."
+3,Complex Academic,"The intelligent student completed the assignment quickly.","Demonstrates varied POS categories (DET, ADJ, NOUN, VERB, ADV)."
+4,Verb Form Error,"She has went to the library and he did wrote a note.","Demonstrates incorrect past participle and auxiliary usage."
+5,Article Usage,"She ate a apple while reading an fascinating book.","Demonstrates improper a/an indefinite article usage."
+6,Preposition Error,"Success depend of consistent practice and dedication.","Demonstrates common preposition collocation error."
+7,Confused Words,"Their is an important lesson in your textbook.","Demonstrates homophone confusion (their vs there)."
+8,Clean Sentence,"Natural language processing transforms educational technology worldwide.","Error-free control sentence."
+9,Spelling Error,"I will recieve the package tommorow morning.","Demonstrates common spelling mistakes."
+10,Pronoun & Verb,"He don't know the exact answer to this question.","Demonstrates 3rd person singular negative contraction error."
